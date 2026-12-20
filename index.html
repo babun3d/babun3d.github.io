@@ -303,10 +303,50 @@ footer{padding:80px 0 34px}
 .col[data-cat="Bardak Altlıkları"] .col-img{object-fit:cover;object-position:center}
 .card[data-id$="-bardak-altligi"]:hover .ph img,
 .col[data-cat="Bardak Altlıkları"]:hover .col-img{transform:none}
-#pmodal[data-coaster="true"] .gallery .main img{object-position:center}
-#pmodal[data-coaster="true"] .thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,64px));justify-content:center}
-#pmodal[data-coaster="true"] .thumbs button{width:100%;height:auto;aspect-ratio:1}
-#pmodal[data-coaster="true"] .thumbs img{object-fit:contain;object-position:center}
+/* Keep the same crop ratio throughout the coaster catalogue and gallery.
+   Crop only surplus backdrop; image originals and their proportions stay intact. */
+.card[data-id$="-bardak-altligi"] .ph img,
+#pmodal[data-coaster="true"] .gallery .main img,
+#pmodal[data-coaster="true"] .thumbs img{object-fit:cover;object-position:50% var(--photo-y,50%)}
+#pmodal[data-coaster="true"] .gallery{align-items:center;justify-content:center}
+#pmodal[data-coaster="true"] .gallery .main{flex:0 0 auto;min-height:0;width:100%;max-width:420px;aspect-ratio:1/1.08}
+#pmodal[data-coaster="true"] .thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,64px));justify-content:center;width:100%}
+#pmodal[data-coaster="true"] .thumbs button{width:100%;height:auto;aspect-ratio:1/1.08}
+img[src="bardak-altligi-kedi-bardakli-on.jpg"]{--photo-y:28%}
+img[src="bardak-altligi-maymun-bardakli-on.jpg"]{--photo-y:29%}
+img[src="bardak-altligi-tilki-bardakli-on.jpg"]{--photo-y:30%}
+img[src="bardak-altligi-koyun-bardakli-on.jpg"]{--photo-y:26%}
+img[src="bardak-altligi-domuz-bardakli-on.jpg"]{--photo-y:27%}
+img[src="bardak-altligi-ordek-bardakli-on.jpg"]{--photo-y:23%}
+img[src="bardak-altligi-kaz-bardakli-on.jpg"]{--photo-y:32%}
+img[src="bardak-altligi-kedi-bardakli-sol.jpg"]{--photo-y:33%}
+img[src="bardak-altligi-maymun-bardakli-sol.jpg"]{--photo-y:35%}
+img[src="bardak-altligi-tilki-bardakli-sol.jpg"]{--photo-y:33%}
+img[src="bardak-altligi-koyun-bardakli-sol.jpg"]{--photo-y:36%}
+img[src="bardak-altligi-domuz-bardakli-sol.jpg"]{--photo-y:34%}
+img[src="bardak-altligi-ordek-bardakli-sol.jpg"]{--photo-y:34%}
+img[src="bardak-altligi-kaz-bardakli-sol.jpg"]{--photo-y:25%}
+img[src="bardak-altligi-kedi-bardakli-sag.jpg"]{--photo-y:28%}
+img[src="bardak-altligi-maymun-bardakli-sag.jpg"]{--photo-y:35%}
+img[src="bardak-altligi-tilki-bardakli-sag.jpg"]{--photo-y:25%}
+img[src="bardak-altligi-koyun-bardakli-sag.jpg"]{--photo-y:25%}
+img[src="bardak-altligi-domuz-bardakli-sag.jpg"]{--photo-y:31%}
+img[src="bardak-altligi-ordek-bardakli-sag.jpg"]{--photo-y:29%}
+img[src="bardak-altligi-kaz-bardakli-sag.jpg"]{--photo-y:14%}
+img[src="bardak-altligi-kedi-bardaksiz-on.jpg"]{--photo-y:100%}
+img[src="bardak-altligi-maymun-bardaksiz-on.jpg"]{--photo-y:100%}
+img[src="bardak-altligi-tilki-bardaksiz-on.jpg"]{--photo-y:83%}
+img[src="bardak-altligi-koyun-bardaksiz-on.jpg"]{--photo-y:100%}
+img[src="bardak-altligi-domuz-bardaksiz-on.jpg"]{--photo-y:100%}
+img[src="bardak-altligi-ordek-bardaksiz-on.jpg"]{--photo-y:100%}
+img[src="bardak-altligi-kaz-bardaksiz-on.jpg"]{--photo-y:100%}
+img[src="bardak-altligi-kedi-bardaksiz-arka.jpg"]{--photo-y:97%}
+img[src="bardak-altligi-maymun-bardaksiz-arka.jpg"]{--photo-y:95%}
+img[src="bardak-altligi-tilki-bardaksiz-arka.jpg"]{--photo-y:91%}
+img[src="bardak-altligi-koyun-bardaksiz-arka.jpg"]{--photo-y:98%}
+img[src="bardak-altligi-domuz-bardaksiz-arka.jpg"]{--photo-y:93%}
+img[src="bardak-altligi-ordek-bardaksiz-arka.jpg"]{--photo-y:90%}
+img[src="bardak-altligi-kaz-bardaksiz-arka.jpg"]{--photo-y:98%}
 </style>
 </head>
 <body>
