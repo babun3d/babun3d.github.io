@@ -347,6 +347,25 @@ img[src="bardak-altligi-koyun-bardaksiz-arka.jpg"]{--photo-y:98%}
 img[src="bardak-altligi-domuz-bardaksiz-arka.jpg"]{--photo-y:93%}
 img[src="bardak-altligi-ordek-bardaksiz-arka.jpg"]{--photo-y:90%}
 img[src="bardak-altligi-kaz-bardaksiz-arka.jpg"]{--photo-y:98%}
+/* Recenter the actual coaster in the front and back photographs.
+   A common, modest crop of blank backdrop keeps both angles the same scale. */
+#pmodal[data-coaster="true"] .thumbs button{position:relative}
+#pmodal[data-coaster="true"] .gallery .main img[src*="-bardaksiz-"],
+#pmodal[data-coaster="true"] .thumbs img[src*="-bardaksiz-"]{position:absolute;inset:0 auto 0 var(--photo-left);width:122%;max-width:none;height:100%;object-position:50% var(--center-y)}
+img[src="bardak-altligi-kedi-bardaksiz-on.jpg"]{--photo-left:-14.43%;--center-y:86.4%}
+img[src="bardak-altligi-maymun-bardaksiz-on.jpg"]{--photo-left:-17.17%;--center-y:79.3%}
+img[src="bardak-altligi-tilki-bardaksiz-on.jpg"]{--photo-left:-12.83%;--center-y:68.4%}
+img[src="bardak-altligi-koyun-bardaksiz-on.jpg"]{--photo-left:-19.22%;--center-y:79.3%}
+img[src="bardak-altligi-domuz-bardaksiz-on.jpg"]{--photo-left:-16.71%;--center-y:82.6%}
+img[src="bardak-altligi-ordek-bardaksiz-on.jpg"]{--photo-left:-17.85%;--center-y:82.6%}
+img[src="bardak-altligi-kaz-bardaksiz-on.jpg"]{--photo-left:-21.74%;--center-y:92.2%}
+img[src="bardak-altligi-kedi-bardaksiz-arka.jpg"]{--photo-left:-3.23%;--center-y:75.5%}
+img[src="bardak-altligi-maymun-bardaksiz-arka.jpg"]{--photo-left:-1.63%;--center-y:73.4%}
+img[src="bardak-altligi-tilki-bardaksiz-arka.jpg"]{--photo-left:-2.32%;--center-y:71.3%}
+img[src="bardak-altligi-koyun-bardaksiz-arka.jpg"]{--photo-left:-3.23%;--center-y:76.3%}
+img[src="bardak-altligi-domuz-bardaksiz-arka.jpg"]{--photo-left:-2.55%;--center-y:73.4%}
+img[src="bardak-altligi-ordek-bardaksiz-arka.jpg"]{--photo-left:-2.55%;--center-y:70.5%}
+img[src="bardak-altligi-kaz-bardaksiz-arka.jpg"]{--photo-left:-0.03%;--center-y:76.3%}
 </style>
 </head>
 <body>
