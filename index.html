@@ -605,13 +605,15 @@ img[src="bardak-altligi-kaz-bardaksiz-arka.jpg"]{--photo-left:-0.03%;--center-y:
       <p class="desc" id="pDesc"></p>
       <div id="pColorsWrap"><div class="opt-label">Renk: <span id="pColorName"></span></div><div class="colors" id="pColors"></div></div>
       <dl class="specs" id="pSpecs"></dl>
-      <div class="operator-info" aria-labelledby="pOperatorTitle" style="border-top:1px solid var(--line);padding-top:16px">
-        <h3 id="pOperatorTitle" style="font-size:16px;line-height:1.4;margin-bottom:8px">Satıcı ve üretici bilgileri</h3>
-        <p style="font-size:14px;line-height:1.6">Mehmet Emir Aydın — Babun3D</p>
-        <address style="font-style:normal;font-size:14px;line-height:1.6">Soğanlı Mahallesi, Edirne Caddesi No: 9/17, Bahçelievler / İstanbul, Türkiye</address>
-        <a href="mailto:babun3d@gmail.com" style="font-size:14px;text-decoration:underline;overflow-wrap:anywhere">babun3d@gmail.com</a>
-      </div>
       <div class="buy" id="pBuy"></div>
+      <details class="operator-info" style="border-top:1px solid var(--line);padding-top:10px;font-size:13px;color:var(--muted)">
+        <summary style="cursor:pointer;font-weight:500">Satıcı ve üretici bilgileri</summary>
+        <div style="margin-top:10px;line-height:1.6">
+          <p>Mehmet Emir Aydın — Babun3D</p>
+          <address style="font-style:normal">Soğanlı Mahallesi, Edirne Caddesi No: 9/17, Bahçelievler / İstanbul, Türkiye</address>
+          <a href="mailto:babun3d@gmail.com" style="text-decoration:underline;overflow-wrap:anywhere">babun3d@gmail.com</a>
+        </div>
+      </details>
     </div>
   </div>
 </div>
@@ -829,6 +831,7 @@ $$(".rv").forEach(el=>io?io.observe(el):el.classList.add("in"));
 </script>
 </body>
 </html>
+
 
 
 
